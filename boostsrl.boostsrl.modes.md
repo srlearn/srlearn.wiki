@@ -1,10 +1,11 @@
 # boostsrl.boostsrl.modes
 
 ```python
-boostsrl.boostsrl.modes(background, target, bridgers=None, precomputes=None, loadAllLibraries=False,
-useStdLogicVariables=False, usePrologVariables=False, recursion=False, lineSearch=False, resampleNegs=False, 
-treeDepth=None, maxTreeDepth=None, nodeSize=None, numOfClauses=None, numOfCycles=None, minLCTrees=None, 
-incrLCTrees=None)
+boostsrl.boostsrl.modes(background, target, bridgers=None, precomputes=None,
+loadAllLibraries=False, useStdLogicVariables=False, usePrologVariables=False,
+recursion=False, lineSearch=False, resampleNegs=False, treeDepth=None,
+maxTreeDepth=None, nodeSize=None, numOfClauses=None, numOfCycles=None,
+minLCTrees=None, incrLCTrees=None)
 ```
 
 Specify background knowledge for a target domain, which will be passed to boostsrl during learning.
